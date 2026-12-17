@@ -1,0 +1,16 @@
+{
+    "body": "Hello,\n\nYour deployment has finished. Resource: {{ resource.name }}\n",
+    "description": "Sends a notification email, for BS5 UI testing.",
+    "from_address": null,
+    "id": "OHK-o3p6yoyb",
+    "last_updated": "2026-12-17",
+    "max_retries": 0,
+    "name": "Send Test Notification Email",
+    "resource_technologies": [],
+    "script_filename": "OHK-o3p6yoyb_script.py",
+    "send_to_address": null,
+    "send_to_job_owner": true,
+    "shared": true,
+    "subject": "Your deployment of {{ resource.name }} is complete",
+    "type": "Email Hook"
+}

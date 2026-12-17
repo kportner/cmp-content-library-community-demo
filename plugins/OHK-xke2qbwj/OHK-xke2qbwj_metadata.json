@@ -1,0 +1,11 @@
+{
+    "description": "A test flow hook",
+    "id": "OHK-xke2qbwj",
+    "last_updated": "2026-12-17",
+    "max_retries": 0,
+    "name": "Test Flow Hook",
+    "resource_technologies": [],
+    "script_filename": "OHK-xke2qbwj_script.py",
+    "shared": true,
+    "type": "External Flow"
+}

@@ -1,0 +1,15 @@
+{
+    "credentials": "YOUR_CREDENTIALS",
+    "description": "Copies a sample config file to the target server, for BS5 UI testing.",
+    "destination_path": "/tmp/cloudbolt_test_config.txt",
+    "id": "OHK-zwwxvqb9",
+    "last_updated": "2026-12-17",
+    "max_retries": 0,
+    "name": "Copy Test Config File",
+    "resource_technologies": [],
+    "script_filename": "OHK-zwwxvqb9_script.py",
+    "shared": true,
+    "size": null,
+    "target_os_families": [],
+    "type": "Copy File"
+}
