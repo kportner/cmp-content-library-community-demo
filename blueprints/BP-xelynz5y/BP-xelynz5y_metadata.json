@@ -1,0 +1,411 @@
+{
+    "any_group_can_deploy": false,
+    "auto_historical_resources": false,
+    "deployment_items": [
+        {
+            "continue_on_failure": false,
+            "dependencies": {
+                "blueprint": "blueprints/BP-6ccthvaf"
+            },
+            "deploy_seq": 1,
+            "description": "",
+            "execute_in_parallel": false,
+            "id": "BDI-c36mr92q",
+            "name": "Test Dependent Fields",
+            "rate": null,
+            "restrict_execution_scope": true,
+            "show_on_order_form": false,
+            "tier_type": "blueprint"
+        },
+        {
+            "all_environments_enabled": false,
+            "allowed_os_families": [
+                "Oracle Enterprise Linux"
+            ],
+            "applications": null,
+            "deploy_seq": 2,
+            "description": "",
+            "environment_selection_orchestration": null,
+            "execute_in_parallel": false,
+            "hostname_template": "kportnerOCI-00X",
+            "id": "BDI-78rs9xo3",
+            "name": "OCI Server Tier",
+            "os_build": null,
+            "rate": null,
+            "restrict_applications": false,
+            "show_on_order_form": false,
+            "tier_type": "server"
+        },
+        {
+            "all_environments_enabled": false,
+            "allowed_os_families": [
+                "CentOS"
+            ],
+            "applications": null,
+            "deploy_seq": 3,
+            "description": "",
+            "environment_selection_orchestration": null,
+            "execute_in_parallel": false,
+            "hostname_template": "CentOS-00X",
+            "id": "BDI-9gkb14wn",
+            "name": "Azure Servier Tier",
+            "os_build": {
+                "href": "/api/v3/cmp/osBuilds/OSB-stw9cdlw/",
+                "title": "CentOS_SharedImage_SRM"
+            },
+            "rate": null,
+            "restrict_applications": false,
+            "show_on_order_form": false,
+            "tier_type": "server"
+        },
+        {
+            "action_name": "My Action",
+            "continue_on_failure": false,
+            "dependencies": {
+                "hook": "plugins/OHK-61df3d6r"
+            },
+            "deploy_seq": 4,
+            "description": "This is the descriptiong",
+            "enabled": false,
+            "execute_in_parallel": false,
+            "id": "BDI-32c1xcyl",
+            "name": "My Action",
+            "parameter_defaults": [
+                {
+                    "label": "Parm2",
+                    "name": "parm2_a249",
+                    "value": "p2_opt2"
+                }
+            ],
+            "rate": null,
+            "run_on_scale_up": true,
+            "show_on_order_form": false,
+            "tier_type": "plugin"
+        },
+        {
+            "action_name": "Sample Script",
+            "continue_on_failure": false,
+            "dependencies": {
+                "hook": "plugins/OHK-wu2dlqf5"
+            },
+            "deploy_seq": 5,
+            "description": "",
+            "enabled": false,
+            "execute_in_parallel": false,
+            "id": "BDI-2qk2wu1y",
+            "name": "Run Sample Script",
+            "rate": null,
+            "run_on_scale_up": true,
+            "server_tiers": [
+                "OCI Server Tier",
+                "Azure Servier Tier"
+            ],
+            "show_on_order_form": true,
+            "tier_type": "script"
+        },
+        {
+            "action_name": "Copy Test Config File",
+            "continue_on_failure": false,
+            "dependencies": {
+                "hook": "plugins/OHK-zwwxvqb9"
+            },
+            "deploy_seq": 6,
+            "description": null,
+            "enabled": false,
+            "execute_in_parallel": false,
+            "id": "BDI-xgu7jkoh",
+            "name": "Copy Test Config",
+            "rate": null,
+            "run_on_scale_up": true,
+            "show_on_order_form": true,
+            "tier_type": "copy"
+        },
+        {
+            "action_name": "Test Flow Hook",
+            "continue_on_failure": false,
+            "dependencies": {
+                "hook": "plugins/OHK-xke2qbwj"
+            },
+            "deploy_seq": 7,
+            "description": null,
+            "execute_in_parallel": false,
+            "id": "BDI-wvmppzg2",
+            "name": "Run Test Flow",
+            "rate": null,
+            "run_on_scale_up": true,
+            "show_on_order_form": true,
+            "tier_type": "workflow"
+        },
+        {
+            "action_name": "Test Webhook",
+            "continue_on_failure": false,
+            "dependencies": {
+                "hook": "plugins/OHK-2nxkfisa"
+            },
+            "deploy_seq": 8,
+            "description": null,
+            "enabled": false,
+            "execute_in_parallel": false,
+            "id": "BDI-s31p3ur4",
+            "name": "Call Test Webhook",
+            "rate": null,
+            "run_on_scale_up": true,
+            "show_on_order_form": true,
+            "tier_type": "webhook"
+        },
+        {
+            "action_name": "Send Test Notification Email",
+            "continue_on_failure": false,
+            "dependencies": {
+                "hook": "plugins/OHK-o3p6yoyb"
+            },
+            "deploy_seq": 9,
+            "description": null,
+            "enabled": false,
+            "execute_in_parallel": false,
+            "id": "BDI-hxlfrf7c",
+            "name": "Send Completion Email",
+            "rate": null,
+            "run_on_scale_up": true,
+            "show_on_order_form": true,
+            "tier_type": "email"
+        },
+        {
+            "confirm_terraform_plan": true,
+            "default_tfvars": "{\"region\": \"us-east-1\", \"access_key\": \"AKIAIOSFODNN7EXAMPLE\", \"secret_key\": \"wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY\", \"ami\": \"ami-0c55b159cbfafe1f0\", \"subnet_id\": \"subnet-0123456789abcdef0\", \"instance_type\": \"t3.micro\", \"key_name\": \"my-test-keypair\", \"hostname\": \"tf-test-instance\"}",
+            "deploy_seq": 10,
+            "description": "Terraform Operation created via shell_plus for BS5 UI testing on the build tab.",
+            "execute_in_parallel": false,
+            "has_environment_option": true,
+            "id": "BDI-l63itbbr",
+            "name": "AWS EC2 Instance (TF)",
+            "plan_directory": "tf_operations/aws/ec2_instance",
+            "rate": null,
+            "refresh_on_order": false,
+            "resource_type": {
+                "categories": [],
+                "description": null,
+                "icon": "",
+                "id": "RT-wtoyrbjm",
+                "internal_only": false,
+                "label": "Service",
+                "lifecycle": "ACTIVE",
+                "list_view_columns": [],
+                "name": "service",
+                "plural_label": null
+            },
+            "show_on_order_form": true,
+            "terraform_version": "",
+            "tier_type": "tfoperation",
+            "variable_maps": [],
+            "working_directory": {
+                "connection_info": {
+                    "auth_plugin": null,
+                    "headers": "CBv3$hkdf$sha256$mgs5wGpMmr6ErGLIrdM6oQ==$YwzDEPJnXJZaQIvO$BoPzNLVn/xx0GSLziFBsGw==",
+                    "host": "github.com",
+                    "id": "CON-l9tz88dz",
+                    "name": "Git",
+                    "password": "CBv3$hkdf$sha256$+FM77DrfziFUN5GNUqmsuQ==$ZDftAj0ymA5701ya$kWJnUMDgP6NvEplwRpxi4T4w4ZmBi8wW4ldU9AyfeyQqgk+JF5VXH7DzoCQyYod2CM1DjPmhsIU=",
+                    "port": null,
+                    "protocol": "https",
+                    "use_auth_headers": false,
+                    "username": "kportner"
+                },
+                "git_branch": "master",
+                "label": "Automatically Generated Source Directory for Terraform Operation My Instance",
+                "local_path": "/var/opt/cloudbolt/working_directories/source_dir_for_tfoperationc693b14f-ab2d-4ebb-ba46-b1ae22cb53ea",
+                "name": "source_dir_for_tfoperationc693b14f-ab2d-4ebb-ba46-b1ae22cb53ea",
+                "replace_existing_directory": true,
+                "source_path_or_url": "https://github.com/CloudBoltSoftware/testing-terraform-plans.git",
+                "source_type": "GIT"
+            }
+        },
+        {
+            "deploy_seq": 11,
+            "description": "Example F5 Big-IP load balancer item for testing the BS5 SI card details panel.",
+            "destination_port": 8443,
+            "execute_in_parallel": false,
+            "id": "BDI-72py0qb6",
+            "loadbalancer_type": "F5",
+            "name": "F5 Big-IP Load Balancer (f5)",
+            "parameters": "{}",
+            "rate": null,
+            "show_on_order_form": false,
+            "source_port": 443,
+            "tier_type": "loadbalancer",
+            "vip_name_template": ""
+        },
+        {
+            "deploy_seq": 12,
+            "description": "Example AWS Elastic Load Balancer item for testing the BS5 SI card details panel.",
+            "destination_port": 8080,
+            "execute_in_parallel": false,
+            "id": "BDI-rmzxdooj",
+            "loadbalancer_type": "elb",
+            "name": "AWS ELB Load Balancer (aws_elb)",
+            "parameters": "{}",
+            "rate": null,
+            "server_tiers": [
+                "OCI Server Tier"
+            ],
+            "show_on_order_form": false,
+            "source_port": 80,
+            "tier_type": "loadbalancer",
+            "vip_name_template": ""
+        },
+        {
+            "deploy_seq": 13,
+            "description": "Example HA Proxy load balancer item for testing the BS5 SI card details panel.",
+            "destination_port": 80,
+            "execute_in_parallel": false,
+            "id": "BDI-qbc3mssh",
+            "loadbalancer_type": "haproxy",
+            "name": "HA Proxy Load Balancer (haproxy)",
+            "parameters": "{}",
+            "rate": null,
+            "server_tiers": [
+                "OCI Server Tier"
+            ],
+            "show_on_order_form": false,
+            "source_port": 80,
+            "tier_type": "loadbalancer",
+            "vip_name_template": ""
+        },
+        {
+            "deploy_seq": 14,
+            "description": "Example VMware NSX Edge Service Gateway load balancer item for testing the BS5 SI card details panel.",
+            "destination_port": 443,
+            "execute_in_parallel": false,
+            "id": "BDI-9qqg0yoi",
+            "loadbalancer_type": "nsx",
+            "name": "NSX ESG Load Balancer (nsx_esg)",
+            "parameters": "{}",
+            "rate": null,
+            "server_tiers": [
+                "OCI Server Tier"
+            ],
+            "show_on_order_form": false,
+            "source_port": 443,
+            "tier_type": "loadbalancer",
+            "vip_name_template": ""
+        },
+        {
+            "deploy_seq": 15,
+            "description": "Example Azure Application Load Balancer item for testing the BS5 SI card details panel.",
+            "destination_port": 80,
+            "execute_in_parallel": false,
+            "id": "BDI-wjoc30xp",
+            "loadbalancer_type": "azure_alb",
+            "name": "Azure ALB Load Balancer (azure_alb)",
+            "parameters": "{}",
+            "rate": null,
+            "server_tiers": [
+                "OCI Server Tier"
+            ],
+            "show_on_order_form": false,
+            "source_port": 80,
+            "tier_type": "loadbalancer",
+            "vip_name_template": ""
+        },
+        {
+            "config_file": null,
+            "deploy_new_cluster": false,
+            "deploy_seq": 16,
+            "description": "Example Container Object (Kubernetes Pod) item for testing the BS5 SI card details panel.",
+            "execute_in_parallel": false,
+            "id": "BDI-dwopble2",
+            "images": "",
+            "name": "Container Object (Kubernetes)",
+            "rate": null,
+            "show_on_order_form": false,
+            "tier_type": "pod"
+        },
+        {
+            "continue_on_failure": false,
+            "dependencies": {
+                "blueprint": "blueprints/BP-c0imqht8"
+            },
+            "deploy_seq": 17,
+            "description": "",
+            "execute_in_parallel": false,
+            "id": "BDI-a5p62kfw",
+            "name": "OLVM",
+            "rate": null,
+            "restrict_execution_scope": true,
+            "show_on_order_form": false,
+            "tier_type": "blueprint"
+        },
+        {
+            "continue_on_failure": false,
+            "dependencies": {
+                "blueprint": "blueprints/BP-ayhz6xzv"
+            },
+            "deploy_seq": 19,
+            "description": "",
+            "execute_in_parallel": false,
+            "id": "BDI-8rlzsd9x",
+            "name": "Nutanix",
+            "rate": null,
+            "restrict_execution_scope": true,
+            "show_on_order_form": false,
+            "tier_type": "blueprint"
+        }
+    ],
+    "deployment_permissions": [],
+    "description": "",
+    "favorited": true,
+    "global_parameter_constraints": {
+        "slider": {
+            "maximum": "100.00",
+            "minimum": "20.00",
+            "slider_increment": "5.00"
+        }
+    },
+    "icon": "images.png",
+    "id": "BP-xelynz5y",
+    "is_orderable": true,
+    "labels": [],
+    "last_updated": "2026-12-17",
+    "management_actions": [],
+    "metadata_version": "2026.1.0",
+    "name": "All Build Items",
+    "parameters": [
+        {
+            "allow_multiple": false,
+            "available_all_servers": false,
+            "constraints": "Unconstrained",
+            "description": "",
+            "destination": "Both",
+            "field_dependency_controlling_set": [],
+            "field_dependency_dependent_set": [],
+            "global_options": [],
+            "id": "CF-473olbvh",
+            "label": "Slider",
+            "name": "slider",
+            "options": [],
+            "placeholder": "",
+            "relevant_osfamilies": [],
+            "required": false,
+            "show_as_attribute": false,
+            "show_on_servers": false,
+            "type": "INT",
+            "value_pattern_string": ""
+        }
+    ],
+    "resource_name_template": null,
+    "resource_type": {
+        "categories": [],
+        "description": null,
+        "icon": "",
+        "id": "RT-wtoyrbjm",
+        "internal_only": false,
+        "label": "Service",
+        "lifecycle": "ACTIVE",
+        "list_view_columns": [],
+        "name": "service",
+        "plural_label": null
+    },
+    "sequence": 0,
+    "show_recipient_field_on_order_form": false,
+    "teardown_items": []
+}

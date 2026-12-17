@@ -1,0 +1,20 @@
+{
+    "auth_header_name": "",
+    "auth_header_value": "",
+    "authentication_method": "basic",
+    "content_type": "application/json",
+    "custom_headers": "",
+    "description": null,
+    "http_method": "post",
+    "http_username": "",
+    "id": "OHK-2nxkfisa",
+    "last_updated": "2026-12-17",
+    "max_retries": 0,
+    "name": "Test Webhook",
+    "payload": "",
+    "resource_technologies": [],
+    "script_filename": "OHK-2nxkfisa_script.py",
+    "shared": true,
+    "type": "Webhook",
+    "url": "https://example.com/webhook"
+}

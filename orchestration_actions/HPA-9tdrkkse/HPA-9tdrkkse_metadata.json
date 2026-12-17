@@ -1,0 +1,15 @@
+{
+    "action_input_default_values": [],
+    "continue_on_failure": false,
+    "dependencies": {
+        "hook": "plugins/OHK-mha0kk3k"
+    },
+    "description": null,
+    "enabled": true,
+    "hook_point": "Generated Parameter Options",
+    "id": "HPA-9tdrkkse",
+    "last_updated": "2026-12-17",
+    "name": "Generate options for 'BP Generate Options 1'",
+    "run_on_statuses": "",
+    "run_seq": 7
+}
