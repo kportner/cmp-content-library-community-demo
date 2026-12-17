@@ -1,0 +1,15 @@
+{
+    "action_input_default_values": [],
+    "continue_on_failure": false,
+    "dependencies": {
+        "hook": "plugins/OHK-9uiuns4u"
+    },
+    "description": null,
+    "enabled": true,
+    "hook_point": "Generated Parameter Options",
+    "id": "HPA-g67ypgvf",
+    "last_updated": "2026-12-17",
+    "name": "Internal CloudBolt Hook",
+    "run_on_statuses": "",
+    "run_seq": 1
+}

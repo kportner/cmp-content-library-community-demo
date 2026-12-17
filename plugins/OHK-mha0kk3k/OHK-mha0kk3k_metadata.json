@@ -1,0 +1,12 @@
+{
+    "description": null,
+    "id": "OHK-mha0kk3k",
+    "last_updated": "2026-12-17",
+    "max_retries": 0,
+    "name": "Generate options for 'BP Generate Options 1'",
+    "resource_technologies": [],
+    "script_filename": "OHK-mha0kk3k_script.py",
+    "shared": false,
+    "target_os_families": [],
+    "type": "CloudBolt Plug-in"
+}
