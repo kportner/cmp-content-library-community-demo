@@ -1,0 +1,12 @@
+{
+    "description": "",
+    "id": "OHK-m53gyrmw",
+    "last_updated": "2026-12-17",
+    "max_retries": 0,
+    "name": "Generate options for 'BP Parameter 1'",
+    "resource_technologies": [],
+    "script_filename": "OHK-m53gyrmw_script.py",
+    "shared": false,
+    "target_os_families": [],
+    "type": "CloudBolt Plug-in"
+}
